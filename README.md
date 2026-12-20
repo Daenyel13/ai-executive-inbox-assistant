@@ -104,7 +104,11 @@ Production credentials, private email data, and proprietary implementation files
 
 ## 📸 Workflow Screenshot
 
-Coming soon.
+![AI Executive Email Inbox Assistant](workflow-overview.png)
+
+The implemented n8n workflow includes AI-powered email analysis,
+response validation, conditional routing, automated Gmail labeling,
+and duplicate draft checks.
 
 ## 🎬 Demonstration
 
