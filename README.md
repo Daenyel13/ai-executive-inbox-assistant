@@ -110,9 +110,15 @@ The implemented n8n workflow includes AI-powered email analysis,
 response validation, conditional routing, automated Gmail labeling,
 and duplicate draft checks.
 
-## 🎬 Demonstration
+## 🎬 Video Demonstration
 
-Coming soon.
+Watch the AI Executive Email Inbox Assistant in action,
+demonstrating automated email classification, intelligent
+prioritization, Gmail labeling, and AI-generated reply drafts.
+
+[![Watch the Demo](https://img.youtube.com/vi/wObFQX0nmq0/maxresdefault.jpg)](https://youtu.be/wObFQX0nmq0)
+
+[▶ Watch the full demonstration on YouTube](https://youtu.be/wObFQX0nmq0)
 
 ## 🧪 Testing & Validation
 
