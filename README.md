@@ -122,15 +122,30 @@ prioritization, Gmail labeling, and AI-generated reply drafts.
 
 ## 🧪 Testing & Validation
 
-Functional test results will be documented using fictional email data.
+The workflow has undergone initial functional testing using
+fictional business emails to evaluate its core capabilities.
 
+- Automated incoming email detection
+- AI-powered classification and priority scoring
+- Automated Gmail label assignment
+- Context-aware reply draft generation
+- Human-in-the-loop email review
+
+The video demonstration showcases actual workflow outputs
+using fictional test data.
+
+Further reliability, security, and edge-case testing is planned.
 ---
 
 ## 📋 Project Status
 
-Working prototype undergoing further testing and documentation.
+**Status:** Functional Prototype — Demonstration Available
 
-This repository serves as a technical case study. The complete workflow implementation is maintained privately.
+- Core workflow implemented
+- Gmail and Gemini integration operational
+- Initial functional testing completed
+- Public video demonstration available
+- Original implementation maintained privately
 
 ---
 
